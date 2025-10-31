@@ -42,7 +42,8 @@ pip install -r requirements.txt
 
 # Run the application
 python app.py
-Visit http://localhost:5000/to access the application.
+Visit http://localhost:5000/  to access the application.
+https://project-samarth-3.onrender.com
 
 🎯 Sample Questions
 The system can answer complex queries like:
